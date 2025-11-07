@@ -5,6 +5,19 @@ const langToggle = document.getElementById('langToggle');
 const menuToggle = document.getElementById('menuToggle');
 const navMenu = document.querySelector('.nav-menu');
 
+// Debounce utility function
+function debounce(func, wait) {
+    let timeout;
+    return function executedFunction(...args) {
+        const later = () => {
+            clearTimeout(timeout);
+            func(...args);
+        };
+        clearTimeout(timeout);
+        timeout = setTimeout(later, wait);
+    };
+}
+
 // Toggle language
 langToggle.addEventListener('click', () => {
     currentLang = currentLang === 'zh' ? 'en' : 'zh';
@@ -70,7 +83,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 let lastScroll = 0;
 const navbar = document.querySelector('.navbar');
 
-window.addEventListener('scroll', () => {
+const handleNavbarScroll = debounce(() => {
     const currentScroll = window.pageYOffset;
     
     if (currentScroll > 100) {
@@ -80,7 +93,9 @@ window.addEventListener('scroll', () => {
     }
     
     lastScroll = currentScroll;
-});
+}, 10);
+
+window.addEventListener('scroll', handleNavbarScroll);
 
 // Intersection Observer for animations
 const observerOptions = {
@@ -104,7 +119,7 @@ sections.forEach(section => {
 });
 
 // Add active state to navigation based on scroll position
-window.addEventListener('scroll', () => {
+const handleNavLinkActive = debounce(() => {
     let current = '';
     const sections = document.querySelectorAll('section');
     
@@ -122,20 +137,12 @@ window.addEventListener('scroll', () => {
             link.classList.add('active');
         }
     });
-});
+}, 10);
+
+window.addEventListener('scroll', handleNavLinkActive);
 
 // Initialize
 document.addEventListener('DOMContentLoaded', () => {
     // Set initial language
     updateLanguage();
-    
-    // Add active class style
-    const style = document.createElement('style');
-    style.textContent = `
-        .nav-menu a.active {
-            color: var(--primary-color);
-            font-weight: 600;
-        }
-    `;
-    document.head.appendChild(style);
 });

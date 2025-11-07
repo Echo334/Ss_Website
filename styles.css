@@ -69,8 +69,13 @@ body {
     transition: color 0.3s;
 }
 
-.nav-menu a:hover {
+.nav-menu a:hover,
+.nav-menu a.active {
     color: var(--primary-color);
+}
+
+.nav-menu a.active {
+    font-weight: 600;
 }
 
 .lang-toggle {
