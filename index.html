@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shen Sen - Computer Technology Graduate Student Portfolio">
+    <meta name="keywords" content="portfolio, computer technology, East China Normal University, web development">
+    <meta name="author" content="Shen Sen">
+    <title>Shen Sen - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Shen Sen</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="lang-toggle" id="langToggle">EN</button>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span data-en="Hello, I'm" data-zh="你好，我是">你好，我是</span>
+                    <span class="highlight">Shen Sen</span>
+                </h1>
+                <p class="hero-subtitle" data-en="Graduate Student in Computer Technology" data-zh="计算机技术专业研究生">计算机技术专业研究生</p>
+                <p class="hero-description" data-en="East China Normal University" data-zh="华东师范大学">华东师范大学</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-en="View Projects" data-zh="查看项目">查看项目</a>
+                    <a href="#contact" class="btn btn-secondary" data-en="Contact Me" data-zh="联系我">联系我</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-en="About Me" data-zh="关于我">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-en="I am a graduate student pursuing a Master's degree in Computer Technology at East China Normal University. I am passionate about software development, web technologies, and creating innovative solutions to complex problems." data-zh="我是华东师范大学计算机技术专业的研究生。我热衷于软件开发、网络技术和为复杂问题创建创新解决方案。">
+                        我是华东师范大学计算机技术专业的研究生。我热衷于软件开发、网络技术和为复杂问题创建创新解决方案。
+                    </p>
+                    <p data-en="My research interests include web development, distributed systems, and artificial intelligence. I am committed to continuous learning and staying updated with the latest technological advancements." data-zh="我的研究兴趣包括Web开发、分布式系统和人工智能。我致力于持续学习，并紧跟最新技术发展。">
+                        我的研究兴趣包括Web开发、分布式系统和人工智能。我致力于持续学习，并紧跟最新技术发展。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-en="Education" data-zh="教育背景">教育背景</h2>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 data-en="Master of Computer Technology" data-zh="计算机技术硕士">计算机技术硕士</h3>
+                        <h4 data-en="East China Normal University" data-zh="华东师范大学">华东师范大学</h4>
+                        <p class="timeline-date" data-en="Expected Graduation" data-zh="预计毕业">预计毕业</p>
+                        <p data-en="Focusing on advanced computer technology, software engineering, and research in cutting-edge technologies." data-zh="专注于先进的计算机技术、软件工程和前沿技术研究。">
+                            专注于先进的计算机技术、软件工程和前沿技术研究。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-en="Technical Skills" data-zh="技术能力">技术能力</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 data-en="Programming Languages" data-zh="编程语言">编程语言</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Web Technologies" data-zh="Web技术">Web技术</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Vue.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Tools & Frameworks" data-zh="工具与框架">工具与框架</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 data-en="Other Skills" data-zh="其他技能">其他技能</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                        <span class="skill-tag">System Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-en="Projects" data-zh="项目成果">项目成果</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 data-en="Portfolio Website" data-zh="个人作品集网站">个人作品集网站</h3>
+                        <p data-en="A responsive personal portfolio website built with modern web technologies to showcase professional background and projects." data-zh="使用现代网络技术构建的响应式个人作品集网站，展示专业背景和项目成果。">
+                            使用现代网络技术构建的响应式个人作品集网站，展示专业背景和项目成果。
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3 data-en="Research Project" data-zh="研究项目">研究项目</h3>
+                        <p data-en="Academic research in computer technology focusing on innovative solutions and practical applications." data-zh="计算机技术学术研究，专注于创新解决方案和实际应用。">
+                            计算机技术学术研究，专注于创新解决方案和实际应用。
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Research</span>
+                            <span class="tag">Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-en="Contact Me" data-zh="联系我">联系我</h2>
+            <div class="contact-content">
+                <p class="contact-description" data-en="Feel free to reach out for collaboration, questions, or just to connect!" data-zh="欢迎联系我进行合作、提问或交流！">
+                    欢迎联系我进行合作、提问或交流！
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        <a href="mailto:shensen@example.com">shensen@example.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        <a href="https://github.com/Echo334" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Shen Sen. <span data-en="All rights reserved." data-zh="版权所有。">版权所有。</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
